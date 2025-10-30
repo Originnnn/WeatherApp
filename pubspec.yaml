@@ -1,0 +1,31 @@
+name: weather_app
+description: Ứng dụng thời tiết hiển thị thông tin thời tiết dựa trên vị trí người dùng.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Package để lấy vị trí GPS
+  geolocator: ^11.0.0
+  
+  # Package để gọi HTTP API
+  http: ^1.2.0
+  
+  # Package để xử lý permissions
+  permission_handler: ^11.3.0
+  
+  # Icons đẹp
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
